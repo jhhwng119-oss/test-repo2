@@ -10,7 +10,7 @@ result3 = num1 * num2
 
 print("Sum:", result1)
 print("Diff:", result2)
-print ("Mul:", result3)
+print ("Multi:", result3)
 
 
 
